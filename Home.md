@@ -1,6 +1,6 @@
 [[images/lead.png]]
 
-**n3-line-chart** is an easy-to-use JavaScript library for creating beautiful charts in AngularJS applications and it is built on top of [D3.js][d3-wiki].
+**n3-line-chart** is an easy-to-use JavaScript library for creating beautiful charts in [AngularJS][angular-home] applications and it is built on top of [D3.js][d3-wiki].
 
 ## Resources
 
@@ -45,6 +45,7 @@ Here is an example how your HTML file should look like.
 </html>
 ```
 
+[angular-home]: https://angularjs.org/ "AngularJS"
 [n3-home]: http://n3-charts.github.io/line-chart "n3-charts Home"
 [n3-playground]: http://n3-charts.github.io/line-chart/#/playground "n3-charts Playground"
 [n3-releases]: https://github.com/n3-charts/line-chart/releases "n3-charts Releases"
