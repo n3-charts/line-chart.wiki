@@ -49,3 +49,51 @@ Name | Description
 `on-hover` | The event handler for a `hover` event triggers when the mouse hovers over a `dot` or `column` of the chart in tooltip mode `none` or `axes`.
 `on-focus` | The event handler for a `focus` event triggers when the mouse hovers over the chart in tooltip mode `scrubber`.
 `on-toggle` | The event handler for a `toggle` event triggers when a series changes its visibility.
+
+## Click
+
+```js
+$scope.onClick = function(d, i){
+  console.log(d, i);
+}
+```
+
+```html
+<linechart data="data" options="options" on-click="onClick"></linechart>
+```
+
+## Hover
+
+```js
+$scope.onHover = function(d, i){
+  console.log(d, i);
+}
+```
+
+```html
+<linechart data="data" options="options" on-hover="onHover"></linechart>
+```
+
+## Focus
+
+```js
+$scope.onFocus = function(d, i, position){
+  console.log(d, i, position);
+}
+```
+
+```html
+<linechart data="data" options="options" on-focus="onFocus"></linechart>
+```
+
+## Toggle
+
+```js
+$scope.onToggle = function(d, i, visible){
+  console.log(d, i, visible);
+}
+```
+
+```html
+<linechart data="data" options="options" on-toggle="onToggle"></linechart>
+```
