@@ -56,11 +56,59 @@ Name | Type | Default | Description
 
 ## Series
 
-## Stack
+```html
+<linechart options="options"></linechart>
+
+<script>
+  ...
+  $scope.options = {
+    series: [
+     {optName: "optValue"},
+     {optName: "optValue"}
+    ]
+  }
+</script>
+```
+
+## Stacks
+
+```html
+<script>
+  ...
+  $scope.options = {
+    stacks: [
+     {optName: "optValue"},
+     {optName: "optValue"}
+    ]
+  }
+</script>
+```
 
 ## Tooltip
 
+```html
+<script>
+  ...
+  $scope.options = {
+    tooltip: {
+      optName: "optValue"
+    }
+  }
+</script>
+```
+
 ## Margin
+
+```html
+<script>
+  ...
+  $scope.options = {
+    margin: {
+      optName: "optValue"
+    }
+  }
+</script>
+```
 
 # Attributes
 
