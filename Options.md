@@ -72,6 +72,8 @@ Name | Type | Default | Description
 
 ## Stacks
 
+With the optional stacks key one can stack multiple series into a single stacked series.
+
 ```html
 <script>
   ...
@@ -83,6 +85,11 @@ Name | Type | Default | Description
   }
 </script>
 ```
+
+Name | Type | Default | Description
+---- | ---- | ------- | ------------
+`series` | Array | [] | Containing the series ids of the series that should be stacked together
+`axis` | String | "y" | Defines the axis on which the new stacked series should be displayed. Valid values are `y` or `y2`.
 
 ## Tooltip
 
