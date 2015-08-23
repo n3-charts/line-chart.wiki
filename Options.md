@@ -34,4 +34,18 @@ Name | Type | Default | Description
 
 # Events
 
+```html
+<linechart event-name="eventHandler"></linechart>
+
+<script>
+  ...
+  $scope.eventHandler = function(d, i) { ... }
+</script>
+```
+
+Name | Description
+---- | ------------
+`on-hover` | The event handler for a `hover` event triggers when the mouse hovers over a `dot` or `column` of the chart in tooltip modes `none` and `axes`.
+`on-focus` | The event handler for a `focus` event triggers when the mouse hovers over the chart in tooltip mode `scrubber`.
+`on-toggle` | The event handler for a `toggle` event triggers when a series changes its visibility.
 
