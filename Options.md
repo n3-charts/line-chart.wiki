@@ -79,8 +79,8 @@ With the optional stacks key one can stack multiple series into a single stacked
   ...
   $scope.options = {
     stacks: [
-     {optName: "optValue"},
-     {optName: "optValue"}
+     {series: ["series0", "series1", "series2"], axis: "y"},
+     {series: ["series0", "series1"], axis: "y"}
     ]
   }
 </script>
@@ -88,7 +88,7 @@ With the optional stacks key one can stack multiple series into a single stacked
 
 Name | Type | Default | Description
 ---- | ---- | ------- | ------------
-`series` | Array[String, String, ...] | [] | Contains the series ids of the series that should be stacked together
+`series` | Array[String, String, ...] | [ ] | Contains the series ids of the series that should be stacked together
 `axis` | String | "y" | Defines the axis on which the new stacked series should be displayed. Valid values are `y` or `y2`.
 
 ## Tooltip
