@@ -97,6 +97,12 @@ Name | Type | Default | Description
 </script>
 ```
 
+Name | Type | Default | Description
+---- | ---- | ------- | ------------
+`mode` | String | "scrubber" | Sets the tooltip mode; either `none`, `axes`, or `scrubber`.
+`interpolate` | Boolean | false | Enables/disables interpolation for the tooltip mode `scrubber`.
+`formatter` | Function | undefined | Allows to modify the tooltip label in mode `scrubber`. Must be a function that takes `x`, `y` and `series` as arguments and returns a string.
+
 ## Margin
 
 ```html
