@@ -98,7 +98,11 @@ Name | Type | Default | Description
   ...
   $scope.options = {
     tooltip: {
-      optName: "optValue"
+      mode: "scrubber",
+      interpolate: false,
+      formatter: function(x,y,series){
+        return x + ": " + y;
+      }
     }
   }
 </script>
@@ -117,7 +121,10 @@ Name | Type | Default | Description
   ...
   $scope.options = {
     margin: {
-      optName: "optValue"
+      left: 50,
+      top: 20,
+      right: 50,
+      bottom: 60
     }
   }
 </script>
