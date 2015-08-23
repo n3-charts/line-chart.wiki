@@ -20,6 +20,48 @@ Name | Type | Default | Description
 `hideOverflow` | Boolean | false | Shows/hides the overflowing data of the chart area; clips the data in the chart area to avoid displaying negative values for certain lineModes (e.g. cardinal) or when zooming is enabled if set to `true`. (See issue #120 about that.)
 `columnsHGap` | Number | 5 | Sets the space between two columns in pixels for all series with the type `column`.
 
+## Axes
+
+```html
+<linechart options="options"></linechart>
+
+<script>
+  ...
+  $scope.options = {
+    axes: {
+      x: {optName: "optValue"},
+      y: {optName: "optValue"},
+      y2: {optName: "optValue"}
+    }
+  }
+</script>
+```
+
+Name | Type | Default | Description
+---- | ---- | ------- | ------------
+`key` | String | "x" | Defines where the chart will look for abscissas values in the data.
+`type` | String | "linear" | Sets the data type of the axis; it can be either `linear` or `date`. If set to `date`, the chart will expect `Date` objects as abscissas. No transformation is done by the chart itself, so the behavior is basically D3.js' time scale's.
+`ticksFormat` | String | "" | Format string, that is parsed with d3.format (d3.time.format for type `date`) to format the axis' ticklabels. By default the raw values are used unformatted
+`ticksFormatter` | Function | undefined | Function that allows to format the axis' ticklabels; must be a function that accepts a single argument and returns a string.
+`tooltipFormat` | String | "" | Format string, that is parsed with d3.format (d3.time.format for type `date`) to format the axis' tooltip values in tooltip mode `axes`. By default, it uses the same format as `ticksFormat`.
+`tooltipFormatter` | Function | undefined | Function that allows to format the axis' tooltip values in tooltip mode `axes`; must be a function that accepts a single argument and returns a string.
+`ticksRotate` | Number ∈ [-45, 45] | 0 | Defines the rotation of the tick labels in degrees (positive values rotate clockwise, and negative vales counter clockwise)
+`min` | Number/Date | auto | Forces the axis minimum value (default is computed from data)
+`max` | Number/Date | auto | Forces the axis maximum value (default is computed from data)
+`ticks` | Number/Array | auto | Configures the axis' ticks; can be either a number of tick values or an array of tick values. (more on this [here](http://stackoverflow.com/a/11661725).)
+`ticksInterval` | Number/Function | auto | Configures the step size of tick values; can be also set to a range or time range function (e.g. d3.time.minute). (more on this [here](https://github.com/mbostock/d3/wiki/Time-Scales#ticks).)
+`innerTicks` | Boolean | false | Displays a small line for every tick when set to `true`.
+`grid` | Boolean | false | Displays a grid lines for every tick when set to `true`.
+`zoomable` | Boolean | false | Enables zooming and panning for this axes when set to `true`.
+
+## Series
+
+## Stack
+
+## Tooltip
+
+## Margin
+
 # Attributes
 
 ```html
