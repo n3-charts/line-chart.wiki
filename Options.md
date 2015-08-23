@@ -45,7 +45,7 @@ Name | Type | Default | Description
 
 Name | Description
 ---- | ------------
-`on-hover` | The event handler for a `hover` event triggers when the mouse hovers over a `dot` or `column` of the chart in tooltip modes `none` and `axes`.
+`on-click` | The event handler for a `click` event triggers when the mouse clicks on a `dot` or `column` of the chart in tooltip mode `none` or `axes`.
+`on-hover` | The event handler for a `hover` event triggers when the mouse hovers over a `dot` or `column` of the chart in tooltip mode `none` or `axes`.
 `on-focus` | The event handler for a `focus` event triggers when the mouse hovers over the chart in tooltip mode `scrubber`.
 `on-toggle` | The event handler for a `toggle` event triggers when a series changes its visibility.
-
