@@ -4,6 +4,7 @@
 
 ## Resources
 
+* [[Options|Options]]
 * [Introduction][n3-home]
 * [Playground][n3-playground]
 
