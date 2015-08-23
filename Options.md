@@ -88,7 +88,7 @@ With the optional stacks key one can stack multiple series into a single stacked
 
 Name | Type | Default | Description
 ---- | ---- | ------- | ------------
-`series` | Array | [] | Containing the series ids of the series that should be stacked together
+`series` | Array[String, String, ...] | [] | Contains the series ids of the series that should be stacked together
 `axis` | String | "y" | Defines the axis on which the new stacked series should be displayed. Valid values are `y` or `y2`.
 
 ## Tooltip
