@@ -40,7 +40,7 @@ Name | Type | Default | Description
 Name | Type | Default | Description
 ---- | ---- | ------- | ------------
 `key` | String | "x" | Defines where the chart will look for abscissas values in the data.
-`type` | String | "linear" | Sets the data type of the axis; it can be either `linear` or `date`. If set to `date`, the chart will expect `Date` objects as abscissas. No transformation is done by the chart itself, so the behavior is basically D3.js' time scale's.
+`type` | String | "linear" | Sets the data type of the axis; it can be either `linear` or `date` (or `log` for `y` and `y2` axes). If set to `date`, the chart will expect `Date` objects as abscissas. No transformation is done by the chart itself, so the behavior is basically D3.js' time scale's.
 `ticksFormat` | String | "" | Format string, that is parsed with d3.format (d3.time.format for type `date`) to format the axis' ticklabels. By default the raw values are used unformatted
 `ticksFormatter` | Function | undefined | Function that allows to format the axis' ticklabels; must be a function that accepts a single argument and returns a string.
 `tooltipFormat` | String | "" | Format string, that is parsed with d3.format (d3.time.format for type `date`) to format the axis' tooltip values in tooltip mode `axes`. By default, it uses the same format as `ticksFormat`.
