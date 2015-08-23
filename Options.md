@@ -69,6 +69,19 @@ Name | Type | Default | Description
   }
 </script>
 ```
+Name | Type | Default | Description
+---- | ---- | ------- | ------------
+`y` | String | "" | mandatory, defines which property on each data row will be used as ordinate value.
+`color` | String | "" | Specify a color (any valid HTML color) for a series; if none given, the chart will set it for you.
+`label` | String | "" | Name of the series that will be used in the legend; if undefined, the `y` value will be used.
+`axis` | String | "y" | Defines which vertical axis should be used for this series; can be either `y` (for left) or `y2` (for right)
+`type` | String | "line" | Defines the series type; can be either `line`, `area` or `column`
+`striped` | Boolean | false | Enables/disables striped areas for the series type `area`.
+`thickness` | String | "1px" | Sets the thickness of the lines for series type `area` or `line`.
+`lineMode` | String | "" | Renders the series as dashed line if set to `dashed` for series type `line` or `area`
+`drawDots` | Boolean | true | Defines whether the series is rendered with dots on a per series basis; overrides the global setting.
+`visible` | Boolean | true | Defines whether the series is initially visible. Will be updated if the series gets hidden or shown through a click on the legend.
+`dotSize` | Number | 2 | Sets the dot size for series with type `line` and `area`.
 
 ## Stacks
 
