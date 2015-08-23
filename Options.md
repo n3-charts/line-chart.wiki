@@ -110,6 +110,13 @@ Name | Type | Default | Description
 </script>
 ```
 
+Name | Type | Default | Description
+---- | ---- | ------- | ------------
+`left` | Number | 50 | Left margin of the chart; area of the y axis
+`top` | Number | 20 | Top margin of the chart
+`right` | Number | 50 | Right margin of the chart; area of the y2 axis
+`bottom` | Number | 60 | Bottom margin of the chart; area of the x axis and the legend
+
 # Attributes
 
 ```html
