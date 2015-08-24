@@ -6,6 +6,7 @@
 
 * [Introduction][n3-home]
 * [[Options, Attributes and Events|Options]]
+* [[FAQ|FAQ]]
 * [Playground][n3-playground]
 
 ## Getting started
