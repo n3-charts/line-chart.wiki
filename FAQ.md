@@ -14,6 +14,6 @@ The height attribute needs to be set manually to display and resize the chart pr
 
 The number of ticks is estimated by the number of points that are displayed; therefore, it can happen that tick values (especially dates and times) overlap. You can solve this by
 
-* Create a bigger margin on the bottom and rotate the ticks by 30 degree with `ticksRotate`. [Here](http://plnkr.co/edit/DGDvtzG3xGbYFeiWTlab?p=preview) is an example.
-* Use less tick values by defining the values that should be displayed in the `ticks` option
-* Use less tick values by defining the `ticksInterval`. [Tick Intervals](https://github.com/mbostock/d3/wiki/Time-Intervals#intervals) can be used like [this](https://github.com/mbostock/d3/wiki/Time-Scales#ticks). 
+* creating a bigger margin on the bottom and rotate the ticks by 30 degree with `ticksRotate`. [Here](http://plnkr.co/edit/DGDvtzG3xGbYFeiWTlab?p=preview) is an example.
+* using less tick values by defining the values that should be displayed in the `ticks` option
+* using less tick values by defining the `ticksInterval`. [Tick Intervals](https://github.com/mbostock/d3/wiki/Time-Intervals#intervals) can be used like [this](https://github.com/mbostock/d3/wiki/Time-Scales#ticks). 
