@@ -113,7 +113,7 @@ Name | Type | Default | Description
     tooltip: {
       mode: "scrubber",
       interpolate: false,
-      formatter: function(x,y,series){
+      formatter: function(x, y, series, raw){
         return x + ": " + y;
       }
     }
@@ -125,7 +125,7 @@ Name | Type | Default | Description
 ---- | ---- | ------- | ------------
 `mode` | String | "scrubber" | Sets the tooltip mode; either `none`, `axes`, or `scrubber`.
 `interpolate` | Boolean | false | Enables/disables interpolation for the tooltip mode `scrubber`.
-`formatter` | Function | undefined | Allows to modify the tooltip label in mode `scrubber`. Must be a function that takes `x`, `y` and `series` as arguments and returns a string.
+`formatter` | Function | undefined | Allows to modify the tooltip label in mode `scrubber`. Must be a function that takes `x`, `y`, `series` and `raw` (the raw data point from the original data array) as arguments and returns a string.
 
 ## Margin
 
@@ -169,7 +169,7 @@ Name | Type | Default | Description
 
 <script>
   ...
-  $scope.eventHandler = function(d, i) { ... }
+  $scope.eventHandler = function(d, i, series, raw) { ... }
 </script>
 ```
 
@@ -183,7 +183,7 @@ Name | Description
 ## Click
 
 ```js
-$scope.onClick = function(d, i){
+$scope.onClick = function(d, i, series, raw){
   console.log(d, i);
 }
 ```
@@ -195,7 +195,7 @@ $scope.onClick = function(d, i){
 ## Hover
 
 ```js
-$scope.onHover = function(d, i){
+$scope.onHover = function(d, i, series, raw){
   console.log(d, i);
 }
 ```
