@@ -175,16 +175,16 @@ Name | Type | Default | Description
 
 Name | Description
 ---- | ------------
-`on-click` | The event handler for a `click` event triggers when the mouse clicks on a `dot` or `column` of the chart in tooltip mode `none` or `axes`.
-`on-hover` | The event handler for a `hover` event triggers when the mouse hovers over a `dot` or `column` of the chart in tooltip mode `none` or `axes`.
+`on-click` | The event handler for a `click` event triggers when the mouse clicks on a `dot` or `column` of the chart.
+`on-hover` | The event handler for a `hover` event triggers when the mouse hovers over a `dot` or `column` of the chart.
 `on-focus` | The event handler for a `focus` event triggers when the mouse hovers over the chart in tooltip mode `scrubber`.
 `on-toggle` | The event handler for a `toggle` event triggers when a series changes its visibility.
 
 ## Click
 
 ```js
-$scope.onClick = function(d, i, series, raw){
-  console.log(d, i);
+$scope.onClick = function(data, index, series, raw){
+  console.log(data, index);
 }
 ```
 
@@ -195,8 +195,8 @@ $scope.onClick = function(d, i, series, raw){
 ## Hover
 
 ```js
-$scope.onHover = function(d, i, series, raw){
-  console.log(d, i);
+$scope.onHover = function(data, index, series, raw){
+  console.log(data, index);
 }
 ```
 
@@ -207,8 +207,8 @@ $scope.onHover = function(d, i, series, raw){
 ## Focus
 
 ```js
-$scope.onFocus = function(d, i, position){
-  console.log(d, i, position);
+$scope.onFocus = function(data, index, position, series, raw){
+  console.log(data, index, position, series, raw);
 }
 ```
 
@@ -219,8 +219,8 @@ $scope.onFocus = function(d, i, position){
 ## Toggle
 
 ```js
-$scope.onToggle = function(d, i, visible){
-  console.log(d, i, visible);
+$scope.onToggle = function(data, index, visible){
+  console.log(data, index, visible);
 }
 ```
 
