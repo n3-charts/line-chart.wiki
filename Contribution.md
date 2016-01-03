@@ -1,10 +1,52 @@
-# My First Contribution
+# Development
+
+**n3-line-charts** is an AngularJS directive written in Typescript on top of D3.js. We use Gulp for running the build tasks, Karma for unit testing and Protractor for integration testing. All our tests are also written in Typescript.
+
+## Getting Started
+Fetch the repo :
+```sh
+$ git clone https://github.com/n3-charts/line-chart.git
+```
+
+Install dev dependencies :
+```sh
+$ npm install
+```
+
+Install the type definitions :
+```sh
+$ tsd reinstall -s
+```
+
+Watch :
+```sh
+$ gulp watch
+```
+
+Or just build :
+```sh
+$ gulp
+```
+
+Run the integration tests :
+
+```sh
+$ gulp test:e2e
+```
+
+Run the demo (http://localhost:1234/test/e2e) :
+
+```sh
+$ gulp demo
+```
+
+## My First Contribution
 
 Please make sure that your feature or fix has already been discussed in the issue section before submitting a PR, so we can make sure the PR is going to be awesome (and accepted).
 
 During the following steps, I will assume that your GitHub user is called `chaosmail`. Please replace `chaosmail` with your GitHub user name.
 
-## TL:DR
+### TL:DR
 
 1. fork this repo on GitHub
 2. `git clone git@github.com:chaosmail/line-chart.git`
