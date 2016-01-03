@@ -1,3 +1,9 @@
+#### No build files when installed via bower
+
+n3-line-chart v1 was previously (and still is) distributed via the package manager `bower`. However, Bower has some restrictions for developers that makes in uncomfortable to work with in comparison to `npm`; that's why we moved to `npm` for distributing n3-line-chart.
+
+Simply run `npm install n3-charts` to install the latest version of n3-line-chart.
+
 #### Using n3-line-charts in a grid with Twitter Bootstrap
 
 The height attribute needs to be set manually to display and resize the chart properly. [Here](http://embed.plnkr.co/nxFt1XnkJVa0dtoNA8J8/preview) is an example.
