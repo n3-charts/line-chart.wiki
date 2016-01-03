@@ -1,6 +1,6 @@
 #### No build files when installed via bower
 
-n3-line-chart v1 was previously (and still is) distributed via the package manager `bower`. However, Bower has some restrictions for developers that makes in uncomfortable to work with in comparison to `npm`; that's why we moved to `npm` for distributing n3-line-chart.
+n3-line-chart v1 was previously (and still is) distributed via the package manager `bower`. However, Bower has some restrictions for developers that makes it uncomfortable to work with (in comparison to `npm`); that's why we moved to `npm` for distributing n3-line-chart. That's the place where you can also find our latest builds.
 
 Simply run `npm install n3-charts` to install the latest version of n3-line-chart.
 
